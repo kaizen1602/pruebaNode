@@ -1,0 +1,47 @@
+Method: Get
+http://localhost:4100/api/provedor
+
+
+Method:POST
+http://localhost:4100/api/provedor
+FORMATO A ENVIAR:
+{
+  "codigo": "1108252740",
+  "nombre": "Kevin",
+  "direccion": "Ca3",
+  "email": "kevin@email.com",
+  "telefono": "3120000000",
+  "ciudad": "tin",
+  "estado": 1,
+  "apellido": "Ocampo",
+  "apellidoSegundo": "uribe"
+}
+
+
+filtrar por apellido
+Method: get
+http://localhost:4100/api/provedor/ocampo
+
+
+Eliminar
+Method: DELETE
+http://localhost:4100/api/provedor/123
+
+
+Editar
+http://localhost:4100/api/provedor/1108252740
+
+formato a ENVIAR
+{
+  "nombre": "Kevin100000",
+  "direccion": "Ca3",
+  "email": "kevin2@email.com",
+  "telefono": "3120000000",
+  "ciudad": "tin",
+  "estado": 1,
+  "apellido": "Ocampo",
+  "apellidoSegundo": "uribe"
+}
+
+
+
